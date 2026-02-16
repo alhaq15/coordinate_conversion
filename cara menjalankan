@@ -1,0 +1,6 @@
+docker build -t soni_proj .
+docker run -p 8000:8000 soni_proj
+
+docker tag soni_doproj soniyora/soni_proj:latest
+docker push soniyora/soni_proj:latest
+

@@ -1,0 +1,5 @@
+typing
+pydantic
+fastapi
+pyproj
+uvicorn

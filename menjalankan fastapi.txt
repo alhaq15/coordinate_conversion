@@ -1,0 +1,40 @@
+pip install fastapi uvicorn
+uvicorn main:app --reload
+
+atau 
+
+fastapi dev main.py
+
+atau
+
+python -m uvicorn main:app --reload
+
+SOLUSI PALING UMUM (99% KASUS)
+🔹 Jika pakai Virtual Environment (SANGAT MUNGKIN)
+
+Masuk ke folder project kamu:
+
+cd path\ke\project
+
+
+Aktifkan venv:
+
+venv\Scripts\activate
+
+
+Tanda berhasil:
+
+(venv) C:\project>
+
+
+Cek FastAPI:
+
+pip show fastapi
+
+
+Lalu jalankan:
+
+python -m uvicorn main:app --reload
+
+
+⚠️ JANGAN install ulang kalau ini berhasil.

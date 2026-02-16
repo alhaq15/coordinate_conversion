@@ -1,0 +1,24 @@
+{
+  "latitude": "6°54'52.9\"S",
+  "longitude": "107°36'35.3\"E",
+  "source_crs": "EPSG:4326",
+  "target_crs": "EPSG:32748"
+}
+
+
+
+{
+  "input": {
+    "latitude_dms": "6°54'52.9\"S",
+    "longitude_dms": "107°36'35.3\"E",
+    "latitude_dd": -6.91469,
+    "longitude_dd": 107.60981
+  },
+  "source_crs": "EPSG:4326",
+  "target_crs": "EPSG:32748",
+  "result": {
+    "x": 789345.21,
+    "y": 9234567.89
+  }
+}
+
